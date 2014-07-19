@@ -20,5 +20,5 @@ Media:
 3. Stephan T. Lavavej videos on Microsoft's Channel9: http://channel9.msdn.com/Tags/stephan-t-lavavej
 
 =====================================================================================================
-my:
+my.
 http://www.slideshare.net/adankevich/raii-and-scopeguard
