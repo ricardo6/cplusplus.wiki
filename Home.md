@@ -1,3 +1,23 @@
 Welcome to the cplusplus wiki!
 Links for resources.
+suggested by Eto
+1. http://www.cppreference.com
+2. http://www.cplusplus.com
+3. C++ FAQ: http://www.parashift.com/c++-faq/
+4. Articles on C++: http://www.drdobbs.com/cpp/
+5. Herb Sutter's blog: http://herbsutter.com/
+6. Scott Meyer's blog: http://scottmeyers.blogspot.com/
+7. Boost library: http://www.boost.org
+8. C++11 FAQ: http://www.stroustrup.com/C++11FAQ.html
+9. Stardard C++ info: http://www.isocpp.org/
+Compilers:
+1. GNU C++: http://gcc.gnu.org
+2. Clang: http://clang.llvm.org
+Media:
+1. C++ now conferences (May 2013): https://github.com/boostcon/cppnow_presentations_2013
+2. Going native (Jan 2012): http://channel9.msdn.com/Events/GoingNative/GoingNative-2012
+3. Stephan T. Lavavej videos on Microsoft's Channel9: http://channel9.msdn.com/Tags/stephan-t-lavavej
+
+=====================================================================================================
+my:
 http://www.slideshare.net/adankevich/raii-and-scopeguard
