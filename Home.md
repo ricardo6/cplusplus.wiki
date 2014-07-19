@@ -1,6 +1,7 @@
 Welcome to the cplusplus wiki!
 Links for resources.
-suggested by Eto
+suggested by Eto.
+
 1. http://www.cppreference.com
 2. http://www.cplusplus.com
 3. C++ FAQ: http://www.parashift.com/c++-faq/
