@@ -11,22 +11,12 @@ Links for resources.
 8. C++11 FAQ: http://www.stroustrup.com/C++11FAQ.html
 9. Stardard C++ info: http://www.isocpp.org/
 Compilers:
-
-***
-
 1. GNU C++: http://gcc.gnu.org
 2. Clang: http://clang.llvm.org
-
-***
-
 Media:
 1. C++ now conferences (May 2013): https://github.com/boostcon/cppnow_presentations_2013
 2. Going native (Jan 2012): http://channel9.msdn.com/Events/GoingNative/GoingNative-2012
 3. Stephan T. Lavavej videos on Microsoft's Channel9: http://channel9.msdn.com/Tags/stephan-t-lavavej
 
 **my.**
-
-***
-
-<hr>
 http://www.slideshare.net/adankevich/raii-and-scopeguard
