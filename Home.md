@@ -37,3 +37,5 @@ http://www.slideshare.net/adankevich/raii-and-scopeguard
 http://cppandbeyond.com/video-gallery/
 
 http://www.gregcons.com/KateBlog/content/binary/Cpp11and14.pdf
+
+https://help.ubuntu.com/community/OpenCV
