@@ -49,3 +49,5 @@ http://www.cprogramming.com/tutorial.html
 http://www.mochima.com/tutorials/strings.html
 
 http://www.cplusplus.com/forum/beginner/17091/
+
+http://www.codeproject.com/Articles/498251/A-Cplusplus-String-class
