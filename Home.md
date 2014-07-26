@@ -51,3 +51,12 @@ http://www.mochima.com/tutorials/strings.html
 http://www.cplusplus.com/forum/beginner/17091/
 
 http://www.codeproject.com/Articles/498251/A-Cplusplus-String-class
+
+http://www.cs.fsu.edu/~myers/c++/notes/stringobj.html
+
+http://en.wikipedia.org/wiki/String_%28C%2B%2B%29
+
+http://www.element14.com/community/community/code_exchange/blog/2013/05/08/c-tutorial--strings
+
+http://www.programmingsimplified.com/c/source-code/c-program-sort-string
+
