@@ -47,3 +47,5 @@ http://www.aulaclic.es/index.htm
 http://www.cprogramming.com/tutorial.html
 
 http://www.mochima.com/tutorials/strings.html
+
+http://www.cplusplus.com/forum/beginner/17091/
