@@ -60,3 +60,4 @@ http://www.element14.com/community/community/code_exchange/blog/2013/05/08/c-tut
 
 http://www.programmingsimplified.com/c/source-code/c-program-sort-string
 
+http://antares.sip.ucm.es/cpareja/libroCPP/docs/libro-completo.pdf  
