@@ -55,3 +55,5 @@ Links for resources
 <a href="http://www.element14.com/community/community/code_exchange/blog/2013/05/08/c-tutorial--strings" target="_blank">C++ Tutorial - Strings</a>
 
 <a href="http://antares.sip.ucm.es/cpareja/libroCPP/docs/libro-completo.pdf" target="_blank">cpp_book_with_examples</a>
+
+<a href="http://en.wikipedia.org/wiki/C%2B%2B11"target="_blank">C++11</a>
