@@ -35,6 +35,7 @@ Links for resources
 <hr /> 
 
 **my.**
+
 http://www.slideshare.net/adankevich/raii-and-scopeguard
 
 http://cppandbeyond.com/video-gallery/
