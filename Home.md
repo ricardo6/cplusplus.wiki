@@ -35,33 +35,14 @@ Links for resources
 <hr /> 
 
 **my.**
+<a href="http://www.slideshare.net/adankevich/raii-and-scopeguard" target="_blank">STL</a>
+<a href="http://cppandbeyond.com/video-gallery/" target="_blank">C++ and Beyond Video Gallery</a>
+<a href="http://www.gregcons.com/KateBlog/content/binary/Cpp11and14.pdf" target="_blank">C++11 and C++14</a>
+<a href="http://www.aulaclic.es/index.htm#seleccion" target="_blank">Programing cources</a>
+<a href="http://www.cprogramming.com/tutorial.html" target="_blank">Programming Tutorials - C, C++, OpenGL, STL</a>
+<a href="http://www.mochima.com/tutorials/strings.html" target="_blank">Strings and String Manipulation in C++</a>
+<a href="http://www.cs.fsu.edu/~myers/c++/notes/stringobj.html" target="_blank">String Objects: The string class library</a>
+<a href="http://en.wikipedia.org/wiki/String_%28C%2B%2B%29" target="_blank">String (C++)</a>
+<a href="http://www.element14.com/community/community/code_exchange/blog/2013/05/08/c-tutorial--strings" target="_blank">C++ Tutorial - Strings</a>
+<a href="http://antares.sip.ucm.es/cpareja/libroCPP/docs/libro-completo.pdf" target="_blank">cpp_book_with_examples</a>
 
-http://www.slideshare.net/adankevich/raii-and-scopeguard
-
-http://cppandbeyond.com/video-gallery/
-
-http://www.gregcons.com/KateBlog/content/binary/Cpp11and14.pdf
-
-https://help.ubuntu.com/community/OpenCV
-
-https://docs.google.com/file/d/0B4wQ-bfpZOVVTFdKVG0tMEVieHM/edit?pli=1
-
-http://www.aulaclic.es/index.htm
-
-http://www.cprogramming.com/tutorial.html
-
-http://www.mochima.com/tutorials/strings.html
-
-http://www.cplusplus.com/forum/beginner/17091/
-
-http://www.codeproject.com/Articles/498251/A-Cplusplus-String-class
-
-http://www.cs.fsu.edu/~myers/c++/notes/stringobj.html
-
-http://en.wikipedia.org/wiki/String_%28C%2B%2B%29
-
-http://www.element14.com/community/community/code_exchange/blog/2013/05/08/c-tutorial--strings
-
-http://www.programmingsimplified.com/c/source-code/c-program-sort-string
-
-http://antares.sip.ucm.es/cpareja/libroCPP/docs/libro-completo.pdf  
