@@ -3,7 +3,7 @@ Links for resources
 
 **suggested by Eto.**
 
-<a href="http://www.cppreference.com " target="_blank">cppreference</a>
+<a href="http://www.cppreference.com" target="_blank">cppreference</a>
 
 <a href="http://www.cplusplus.com" target="_blank">cplusplus</a>
  
