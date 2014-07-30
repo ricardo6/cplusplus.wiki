@@ -57,4 +57,7 @@ Links for resources
 <a href="http://antares.sip.ucm.es/cpareja/libroCPP/docs/libro-completo.pdf" target="_blank">cpp_book_with_examples</a>
 
 <a href="http://en.wikipedia.org/wiki/C%2B%2B11"target="_blank">C++11</a>
+
 <a href="http://resrc.io/list/10/list-of-free-programming-books/" target="_blank">LIST OF FREE PROGRAMING BOOKS/</a>
+
+<a href "http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list"target="_blank">THE DEFINITIVE GUIDE OF C++</a>
