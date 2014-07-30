@@ -1,35 +1,36 @@
 Welcome to the cplusplus wiki!
-Links for resources.
+Links for resources
+
 **suggested by Eto.**
-<a href="http://www.cppreference.com " target="_blank">http://www.cppreference.com</a>
 
-<a href="http://www.cplusplus.com" target="_blank">http://www.cplusplus.com</a>
+<a href="http://www.cppreference.com " target="_blank">cppreference</a>
+
+<a href="http://www.cplusplus.com" target="_blank">cplusplus</a>
  
-<a href="http://www.parashift.com/c++-faq/" target="_blank">C++ FAQ: http://www.parashift.com/c++-faq/</a>
+<a href="http://www.parashift.com/c++-faq/" target="_blank">C++ FAQ: /</a>
 
-<a href="http://www.drdobbs.com/cpp/" target="_blank">Articles on C++: http://www.drdobbs.com/cpp/</a>
+<a href="http://www.drdobbs.com/cpp/" target="_blank">Articles on C++:</a>
 
-<a href="http://herbsutter.com/" target="_blank">Herb Sutter's blog: http://herbsutter.com/</a>
+<a href="http://herbsutter.com/" target="_blank">Herb Sutter's blog:</a>
 
-<a href="http://scottmeyers.blogspot.com/" target="_blank">Scott Meyer's blog: http://scottmeyers.blogspot.com/</a>
+<a href="http://scottmeyers.blogspot.com/" target="_blank">Scott Meyer's blog:</a>
 
-<a href="http://scottmeyers.blogspot.com/" target="_blank">Scott Meyer's blog: http://scottmeyers.blogspot.com/</a>
+<a href="http://www.boost.org" target="_blank">Boost library:</a>
 
-<a href="http://www.boost.org" target="_blank">Boost library: http://www.boost.org</a>
+<a href="http://www.stroustrup.com/C++11FAQ.html" target="_blank">C++11 FAQ: </a>
 
-<a href="http://www.stroustrup.com/C++11FAQ.html" target="_blank">C++11 FAQ: http://www.stroustrup.com/C++11FAQ.html</a>
+<a href="http://www.isocpp.org/" target="_blank">Stardard C++ info: </a>
 
-<a href="http://www.isocpp.org/" target="_blank">Stardard C++ info: http://www.isocpp.org/</a>
+<a href="http://gcc.gnu.org" target="_blank">Compilers: 1. GNU C++:</a>
 
-<a href="http://gcc.gnu.org" target="_blank">Compilers: 1. GNU C++: http://gcc.gnu.org</a>
-
-<a href="http://clang.llvm.org" target="_blank">Clang: http://clang.llvm.org</a>
+<a href="http://clang.llvm.org" target="_blank">Clang: clang.llvm </a>
 
 <a href="https://github.com/boostcon/cppnow_presentations_2013" target="_blank">Media: 1. C++ now conferences (May 2013)</a>
 
-<a href="http://channel9.msdn.com/Events/GoingNative/GoingNative-2012" target="_blank">Going native (Jan 2012): http://channel9.msdn.com/Events/GoingNative/GoingNative-2012</a>
+<a href="http://channel9.msdn.com/Events/GoingNative/GoingNative-2012" target="_blank">Going native (Jan 2012):</a>
 
 <a href="http://channel9.msdn.com/Tags/stephan-t-lavavej" target="_blank">Stephan T. Lavavej videos on Microsoft's Channel9</a>
+ 
 <a href="" target="_blank"></a>
 <hr /> 
 
