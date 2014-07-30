@@ -1,7 +1,7 @@
 Welcome to the cplusplus wiki!
 Links for resources.
 **suggested by Eto.**
-<a href="http://www.cppreference.com " target="_blank">www.cppreference.com</a>
+<a href="http://www.cppreference.com " target="_blank">http://www.cppreference.com</a>
 
 <a href="http://www.cplusplus.com" target="_blank">http://www.cplusplus.com</a>
  
