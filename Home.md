@@ -52,6 +52,8 @@ Links for resources
 
 <a href="http://en.wikipedia.org/wiki/String_%28C%2B%2B%29" target="_blank">String (C++)</a>
 
+<a href="http://www.sanfoundry.com/cplusplus-interview-questions-answers/"target="_blank">1</a>
+
 <a href="http://www.element14.com/community/community/code_exchange/blog/2013/05/08/c-tutorial--strings" target="_blank">C++ Tutorial - Strings</a>
 
 <a href="http://antares.sip.ucm.es/cpareja/libroCPP/docs/libro-completo.pdf" target="_blank">cpp_book_with_examples</a>
@@ -61,3 +63,4 @@ Links for resources
 <a href="http://resrc.io/list/10/list-of-free-programming-books/" target="_blank">LIST OF FREE PROGRAMING BOOKS/</a>
 
 <a href="http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list"target="_blank">THE DEFINITIVE GUIDE OF C++</a>
+
