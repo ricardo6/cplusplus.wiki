@@ -64,3 +64,7 @@ Links for resources
 
 <a href="http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list"target="_blank">THE DEFINITIVE GUIDE OF C++</a>
 
+Notes:
+Obfuscation of code
+
+
