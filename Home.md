@@ -52,7 +52,7 @@ Links for resources
 
 <a href="http://en.wikipedia.org/wiki/String_%28C%2B%2B%29" target="_blank">String (C++)</a>
 
-<a href="http://www.sanfoundry.com/cplusplus-interview-questions-answers/"target="_blank">1</a>
+<a href="http://www.sanfoundry.com/cplusplus-interview-questions-answers/"target="_blank"></a>
 
 <a href="http://www.element14.com/community/community/code_exchange/blog/2013/05/08/c-tutorial--strings" target="_blank">C++ Tutorial - Strings</a>
 
