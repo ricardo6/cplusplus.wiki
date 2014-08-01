@@ -65,6 +65,7 @@ Links for resources
 <a href="http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list"target="_blank">THE DEFINITIVE GUIDE OF C++</a>
 
 <a href="http://www.minidosis.org/#/temas"target="_blank">Curso Basico C++</a>
+
 <a href="http://www.nullptr.me/2011/10/12/c11-lambda-having-fun-with-brackets/"target="_blank">LAMBDA having-fun-with-brackets</a>
 
 **``Notes:``**
