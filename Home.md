@@ -63,11 +63,11 @@ Links for resources
 <a href="http://resrc.io/list/10/list-of-free-programming-books/" target="_blank">LIST OF FREE PROGRAMING BOOKS/</a>
 
 <a href="http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list"target="_blank">THE DEFINITIVE GUIDE OF C++</a>
+<a href="http://www.minidosis.org/#/temas"target="_blank">Curso Basico C++<\a>
 
 **``Notes:``**
 
 Obfuscation of code
 
 <a href="http://www.elefectopigmalion.com/"target="_blank">El Efecto Pigmalion</a>
-
 
