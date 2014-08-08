@@ -68,6 +68,9 @@ Links for resources
 
 <a href="http://www.nullptr.me/2011/10/12/c11-lambda-having-fun-with-brackets/"target="_blank">LAMBDA having-fun-with-brackets</a>
 
+<a href="http://www.java2s.com/"target="_blank"> C++ and All languages </a>
+
+
 **``Notes:``**
 
 Obfuscation of code
