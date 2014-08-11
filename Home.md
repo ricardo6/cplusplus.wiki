@@ -77,6 +77,8 @@ Links for resources
 <a href="http://www.zator.com/Cpp/E_Ce.htm"target="_blank"> The best of C++</a>
 <a href="http://www.c.conclase.net/curso/?cap=029"target="_blank"> The best of C++</a>
 
+<c href="http://arco.esi.uclm.es/~david.villa/pensar_en_C++/vol1/index.html"target="_blank">Pensar en C++</a>
+
 
 **``Notes:``**
 
