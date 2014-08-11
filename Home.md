@@ -79,6 +79,7 @@ Links for resources
 
 <a href="http://arco.esi.uclm.es/~david.villa/pensar_en_C++/vol1/index.html"target="_blank">Pensar en C++</a>
 
+<a href="http://www.codeproject.com/Articles/397492/Move-Semantics-and-Perfect-Forwarding-in-Cplusplus"target="_blank">www.codeproject.com</a>
 
 **``Notes:``**
 
