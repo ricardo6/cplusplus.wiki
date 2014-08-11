@@ -74,6 +74,8 @@ Links for resources
 
 <a href="http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list"target="_blank"> stackoverflow.com/questions and books</a>
 
+<a href="http://www.zator.com/Cpp/E_Ce.htm"target="_blank"> The best of C++</a>
+
 **``Notes:``**
 
 Obfuscation of code
