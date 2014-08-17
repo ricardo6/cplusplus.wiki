@@ -81,6 +81,8 @@ Links for resources
 
 <a href="http://www.codeproject.com/Articles/397492/Move-Semantics-and-Perfect-Forwarding-in-Cplusplus"target="_blank">www.codeproject.com</a>
 
+<a href="http://www.slideshare.net/adankevich/c11-15621074?related=1"target=""_blank>C++11 and C++14</a>
+
 **``Notes:``**
 
 Obfuscation of code
@@ -90,4 +92,3 @@ Obfuscation of code
 <a href="http://www.uncafelitoalasonce.com/"target="_blank">Un Cafelito A Las Once</a> 
 
 <a href="http://boqian.weebly.com/c-programming.html"target="_blank">Rvalue Reference</a> 
-
