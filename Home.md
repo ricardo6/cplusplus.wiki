@@ -92,3 +92,5 @@ Obfuscation of code
 <a href="http://www.uncafelitoalasonce.com/"target="_blank">Un Cafelito A Las Once</a> 
 
 <a href="http://boqian.weebly.com/c-programming.html"target="_blank">Rvalue Reference</a> 
+
+<a href ="http://msdn.microsoft.com/en-us/library/dd293608.aspx"targe="_blank"> Microsoft C++</a>
