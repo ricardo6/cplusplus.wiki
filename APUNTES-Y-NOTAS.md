@@ -16,6 +16,10 @@ http://www.genbetadev.com/cc/repaso-a-c-11-referencias-a-un-r-value
 
 ======================trie====================================================
 http://simplestcodings.blogspot.com/2012/11/trie-implementation-in-c.html
+http://simplestcodings.blogspot.com/p/cc-resources.html
+http://dis.um.es/~ginesgm/temas/tema3-1/sld002.htm
+http://blog.csdn.net/yexianyi/article/details/5574420
+http://kickass.to/a-tour-of-c-bjarne-stroustrup-epub-t8190710.html# 
 
 
 
