@@ -94,3 +94,5 @@ Obfuscation of code
 <a href="http://boqian.weebly.com/c-programming.html"target="_blank">Rvalue Reference</a> 
 
 <a href ="http://msdn.microsoft.com/en-us/library/dd293608.aspx"targe="_blank"> Microsoft C++</a>
+
+http://www.ccplusplus.com/2014/01/std-set-example-c.html
