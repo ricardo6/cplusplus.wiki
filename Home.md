@@ -96,3 +96,4 @@ Obfuscation of code
 <a href ="http://msdn.microsoft.com/en-us/library/dd293608.aspx"targe="_blank"> Microsoft C++</a>
 
 http://www.ccplusplus.com/2014/01/std-set-example-c.html
+http://cs.stanford.edu/people/eroberts/courses/cs106b/
