@@ -1,10 +1,13 @@
-//create a lib
+    //create a lib
+
 clang++ functions.cpp -o libfunctions.so -shared -std=c++11 -fPIC
 
-//compile the main source file, that using the file
+   //compile the main source file, that using the file
+
  clang++ main.cpp -o run -std=c++11 -lfunctions -L.
 
-// execute
+   // execute
+
 LD_LIBRARY_PATH=. ./run 
 
 
