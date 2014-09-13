@@ -2,7 +2,7 @@
 
 clang++ functions.cpp -o libfunctions.so -shared -std=c++11 -fPIC
 
-   //compile the main source file, that using the file
+   //compile the main source file, that using the lib
 
  clang++ main.cpp -o run -std=c++11 -lfunctions -L.
 
