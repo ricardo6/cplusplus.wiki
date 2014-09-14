@@ -1,3 +1,10 @@
+====================================== shared libs =============================================
+http://www.iram.fr/~roche/code/c++/AddNumbers.html
+http://forum.train2game.com/showthread.php/157-Stanford-University-54-C-Video-Tutorials
+http://www.bogotobogo.com/cplusplus/libraries.php
+http://www.opensourceforu.com/2011/12/loading-library-files-in-cpp/
+
+
     //create a lib
 
 clang++ functions.cpp -o libfunctions.so -shared -std=c++11 -fPIC
@@ -9,7 +16,7 @@ clang++ functions.cpp -o libfunctions.so -shared -std=c++11 -fPIC
    // execute
 
 LD_LIBRARY_PATH=. ./run 
-
+======================================================================================================
 
 
 move semantic:
