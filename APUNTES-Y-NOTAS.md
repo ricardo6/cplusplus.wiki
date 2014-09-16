@@ -1,3 +1,6 @@
+============================FSTREAM==== READ AND WRITE===================================
+http://www.kev.pulo.com.au/pp/RESOURCES/cplusplus/ref/iostream/fstream/
+
 ====================================== shared libs =============================================
 http://www.iram.fr/~roche/code/c++/AddNumbers.html
 http://forum.train2game.com/showthread.php/157-Stanford-University-54-C-Video-Tutorials
