@@ -102,4 +102,5 @@ http://systope.blogspot.com/2012/05/procesos-e-hilos.html
 
 
 **``C++ Style Guide:``**
-<a href ="http://google-styleguide.googlecode.com/svn/trunk/cppguide.html"targe="_blank"> Microsoft C++</a>
+
+<a href ="http://google-styleguide.googlecode.com/svn/trunk/cppguide.html"targe="_blank"> C++ style guide</a>
