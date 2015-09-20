@@ -99,3 +99,7 @@ http://www.ccplusplus.com/2014/01/std-set-example-c.html
 http://cs.stanford.edu/people/eroberts/courses/cs106b/
 
 http://systope.blogspot.com/2012/05/procesos-e-hilos.html
+
+
+**``C++ Style Guide:``**
+<a href ="http://google-styleguide.googlecode.com/svn/trunk/cppguide.html"targe="_blank"> Microsoft C++</a>
